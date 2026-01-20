@@ -1,0 +1,18 @@
+node_modules/
+.env
+.env.*
+npm-debug.log*
+.DS_Store
+.vscode/
+logs/
+*.log
+coverage/
+dist/
+build/
+.cache/
+.idea/
+
+# Optional
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
